@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adhitya Maulana Rahman — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">AMR<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting reveal-up">Hello, I'm</p>
+                <h1 class="hero-name reveal-up delay-1">Adhitya Maulana<br><span class="highlight">Rahman</span></h1>
+                <p class="hero-title reveal-up delay-2">Electrical Automation Engineer</p>
+                <p class="hero-desc reveal-up delay-3">
+                    Fresh graduate from Institut Teknologi Sepuluh Nopember with hands-on experience 
+                    in industrial automation, PLC systems, and electrical maintenance.
+                </p>
+                <div class="hero-cta reveal-up delay-4">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#cv" class="btn btn-outline">Download CV</a>
+                </div>
+            </div>
+            <div class="hero-image reveal-scale">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-border"></div>
+                    <img src="assets/photo.jpg" alt="Adhitya Maulana Rahman" loading="eager">
+                    <div class="hero-image-dots"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator reveal-up delay-5">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title reveal-up">About <span class="highlight">Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text reveal-left">
+                    <p>
+                        I am an <strong>Electrical Automation Engineering</strong> graduate from 
+                        <strong>Institut Teknologi Sepuluh Nopember (ITS)</strong>, Indonesia, with a GPA of 3.35/4.00.
+                    </p>
+                    <p>
+                        At <strong>PT PLN Nusantara Power</strong>, I developed a PhotoMOS-based replacement for obsolete 
+                        ABB interposing relays, achieving <0.5 ms switching time, 100M+ switching cycles, 
+                        and >90% projected cost savings — reducing costs from approximately Rp33 million to Rp3.2 million per unit.
+                    </p>
+                    <p>
+                        At <strong>PT Catur Mitra Sukses Makmur</strong>, I developed a PLC-based PID welding current control 
+                        system that reduced maximum overshoot from 23.71% to 3.43% and steady-state error from 3.25% to 1.66%.
+                    </p>
+                </div>
+                <div class="about-stats reveal-right">
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-label">Work Experiences</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="5">0</span>
+                        <span class="stat-label">Major Projects</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="90">0</span>
+                        <span class="stat-suffix">%+</span>
+                        <span class="stat-label">Cost Savings Achieved</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="4">0</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section section-alt" id="education">
+        <div class="container">
+            <h2 class="section-title reveal-up">Education</h2>
+            <div class="education-card reveal-up">
+                <div class="edu-icon">🎓</div>
+                <div class="edu-content">
+                    <h3>Institut Teknologi Sepuluh Nopember (ITS)</h3>
+                    <p class="edu-degree">Bachelor of Electrical Automation Engineering</p>
+                    <p class="edu-meta"><span class="edu-gpa">GPA: 3.35 / 4.00</span> · <span>Jul 2022 — Aug 2026</span></p>
+                    <ul class="edu-details">
+                        <li>Teaching assistant for counter, Line Tracer Analog, and Smart Farming projects</li>
+                        <li>Created circuits and assembled PLC panels</li>
+                        <li>Designed 3D models using SketchUp</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section class="section" id="experience">
+        <div class="container">
+            <h2 class="section-title reveal-up">Work <span class="highlight">Experience</span></h2>
+            <div class="timeline">
+                <!-- Experience 1 -->
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">Jun 2025 — Jun 2026</span>
+                        <h3>Electrical Maintenance Internship</h3>
+                        <h4>PT. Catur Mitra Sukses Makmur</h4>
+                        <ul>
+                            <li>Performed preventive maintenance, inspection, and troubleshooting of electrical and industrial equipment</li>
+                            <li>Designed and implemented a PLC-based closed-loop PID control system using Schneider Zelio Logic PLC and current sensor feedback</li>
+                            <li>Applied Ziegler-Nichols Type II tuning — reduced overshoot from 23.71% to 3.43% and steady-state error from 3.25% to 1.66%</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Experience 2 -->
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">Feb 2025 — Aug 2025</span>
+                        <h3>Electrical Maintenance Internship</h3>
+                        <h4>PT. PLN Nusantara Power UP</h4>
+                        <ul>
+                            <li>Performed predictive maintenance, condition assessments, repair, and calibration of electrical and mechanical equipment</li>
+                            <li>Led research to replace obsolete ABB interposing relays with PhotoMOS-based solid-state alternatives</li>
+                            <li>Designed PhotoMOS (AQV253) replacement circuit — switching time <0.5ms, 100M+ switching cycles</li>
+                            <li>Projected cost savings of >90% — from Rp33M to Rp3.2M per unit</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Experience 3 -->
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">Dec 2020 — Mar 2021</span>
+                        <h3>Warehouse Administration Internship</h3>
+                        <h4>PT. Nitigura Indonesia</h4>
+                        <ul>
+                            <li>Categorized and organized 50+ inventory items, maintaining accurate warehouse records</li>
+                            <li>Recorded and managed 150+ invoices using Microsoft Excel</li>
+                            <li>Organized health and safety equipment and prepared daily work reports</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <h2 class="section-title reveal-up">Featured <span class="highlight">Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card reveal-up">
+                    <div class="project-icon">⚡</div>
+                    <span class="project-year">2025</span>
+                    <h3>PhotoMOS Interposing Relay</h3>
+                    <p>Replacement circuit for obsolete ABB relays using PhotoMOS (AQV253) solid-state technology. Achieved <0.5ms switching, 100M+ cycles, and >90% cost reduction.</p>
+                    <div class="project-tags">
+                        <span>PhotoMOS</span><span>PCB Design</span><span>PLN</span>
+                    </div>
+                </div>
+                <div class="project-card reveal-up delay-1">
+                    <div class="project-icon">🔧</div>
+                    <span class="project-year">2025</span>
+                    <h3>PLC PID Welding Control</h3>
+                    <p>Closed-loop PID control system using Schneider Zelio Logic PLC for welding current regulation. Reduced overshoot from 23.71% to 3.43%.</p>
+                    <div class="project-tags">
+                        <span>PLC</span><span>PID</span><span>Schneider</span>
+                    </div>
+                </div>
+                <div class="project-card reveal-up delay-2">
+                    <div class="project-icon">🤖</div>
+                    <span class="project-year">2023</span>
+                    <h3>Robot Vacuum Cleaner</h3>
+                    <p>Wirausaha Merdeka project — from business idea validation to working prototype. Directed 3D design (SketchUp), PCB/electrical design, and C++ programming.</p>
+                    <div class="project-tags">
+                        <span>Robotics</span><span>C++</span><span>PCB</span>
+                    </div>
+                </div>
+                <div class="project-card reveal-up">
+                    <div class="project-icon">📡</div>
+                    <span class="project-year">2024</span>
+                    <h3>Smart Waste System</h3>
+                    <p>IoT-based smart waste management system. Led cross-functional student team in concept development, 3D design, electrical wiring (Eagle CAD), and assembly.</p>
+                    <div class="project-tags">
+                        <span>IoT</span><span>Eagle CAD</span><span>Team Lead</span>
+                    </div>
+                </div>
+                <div class="project-card reveal-up delay-1">
+                    <div class="project-icon">🏎️</div>
+                    <span class="project-year">2023</span>
+                    <h3>Line Tracer Analog Robot</h3>
+                    <p>Microcontroller-based robot with custom PCB, 4 sensors and 2 DC motors. Achieved 92% successful track-following rate across 15+ test runs.</p>
+                    <div class="project-tags">
+                        <span>PCB</span><span>Sensors</span><span>Motor Control</span>
+                    </div>
+                </div>
+                <div class="project-card reveal-up delay-2">
+                    <div class="project-icon">🚦</div>
+                    <span class="project-year">2022</span>
+                    <h3>Miniature Traffic Light</h3>
+                    <p>Simulated real-world traffic control systems using basic electronics and programming skills.</p>
+                    <div class="project-tags">
+                        <span>Electronics</span><span>Programming</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills">
+        <div class="container">
+            <h2 class="section-title reveal-up">Skills & <span class="highlight">Certifications</span></h2>
+            <div class="skills-grid">
+                <div class="skill-category reveal-up">
+                    <h3>🔩 Hard Skills</h3>
+                    <div class="skill-tags">
+                        <span>Automation Control System</span>
+                        <span>PLC Programming</span>
+                        <span>Siemens</span>
+                        <span>Schneider</span>
+                        <span>Electrical Circuit Design</span>
+                        <span>Electrical Schematic</span>
+                        <span>Calibration</span>
+                        <span>Predictive Maintenance</span>
+                        <span>PCB Layout</span>
+                        <span>Eagle CAD</span>
+                        <span>SketchUp 3D</span>
+                        <span>C++ Programming</span>
+                        <span>PID Control</span>
+                        <span>SCADA</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal-up delay-1">
+                    <h3>📜 Certifications</h3>
+                    <ul class="cert-list">
+                        <li><span class="cert-year">2025</span> Nexgen English Online</li>
+                        <li><span class="cert-year">2024</span> Programmable Logic Controller (PLC)</li>
+                        <li><span class="cert-year">2023</span> K3 Certificate (Occupational Health & Safety)</li>
+                    </ul>
+                </div>
+                <div class="skill-category reveal-up delay-2">
+                    <h3>🏋️ Training</h3>
+                    <ul class="cert-list">
+                        <li><span class="cert-year">2024</span> PLC — PT. ITS Tekno Sains</li>
+                        <li><span class="cert-year">2024</span> SCADA Training</li>
+                    </ul>
+                </div>
+                <div class="skill-category reveal-up delay-2">
+                    <h3>🏆 Achievements</h3>
+                    <ul class="cert-list">
+                        <li><span class="cert-year">2023</span> Wirausaha Merdeka Scholarship — Kampus Merdeka Program</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CV DOWNLOAD ========== -->
+    <section class="section section-alt" id="cv">
+        <div class="container cv-section">
+            <div class="cv-content reveal-up">
+                <h2 class="section-title">Download My <span class="highlight">CV</span></h2>
+                <p>Get a comprehensive overview of my education, experience, and skills in a downloadable format.</p>
+                <a href="assets/Adhitya_Maulana_Rahman-resume.pdf" download class="btn btn-primary btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    Download CV (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal-up">Get In <span class="highlight">Touch</span></h2>
+            <p class="section-subtitle reveal-up">I'm open to new opportunities and collaborations. Feel free to reach out!</p>
+            <div class="contact-grid">
+                <a href="tel:081938122004" class="contact-card reveal-up">
+                    <div class="contact-icon">📱</div>
+                    <h3>Phone</h3>
+                    <p>081938122004</p>
+                </a>
+                <a href="mailto:mrdhityarahman@gmail.com" class="contact-card reveal-up delay-1">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>mrdhityarahman@gmail.com</p>
+                </a>
+                <a href="https://www.linkedin.com/in/dhityarrh" target="_blank" class="contact-card reveal-up delay-2">
+                    <div class="contact-icon">💼</div>
+                    <h3>LinkedIn</h3>
+                    <p>linkedin.com/in/dhityarrh</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Adhitya Maulana Rahman. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
